@@ -1,0 +1,35 @@
+{
+  "name": "marketing-bot",
+  "version": "0.1.0",
+  "description": "Personal content creation assistant that monitors social signals and suggests content",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "bluesky",
+    "social-media",
+    "content-creation",
+    "marketing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "eslint": "^8.55.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  },
+  "dependencies": {
+    "@atproto/api": "^0.12.0",
+    "dotenv": "^16.3.0",
+    "yaml": "^2.3.0"
+  }
+}

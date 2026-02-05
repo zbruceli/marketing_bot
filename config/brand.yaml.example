@@ -1,0 +1,30 @@
+# Personal Brand Profile
+# Copy this file to brand.yaml and customize it
+
+name: "Your Name"
+
+# Topics you want to engage with
+topics:
+  - technology
+  - startups
+  - AI
+
+# Your content tone/voice
+tone: professional yet approachable
+
+# Topics to avoid
+avoid:
+  - politics
+  - controversial topics
+
+# How you engage with others
+engagement_style: thoughtful, adds value
+
+# Keywords to monitor
+keywords:
+  - artificial intelligence
+  - machine learning
+  - startup funding
+
+# Accounts to monitor (Bluesky handles)
+watch_accounts: []
